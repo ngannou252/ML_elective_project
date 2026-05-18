@@ -1,0 +1,13 @@
+defaults:
+  - base
+
+model:
+  backbone:
+    arch: mobilenet
+    variant: v2
+    pretrained: true
+  fpn_channels: 128
+
+train:
+  batch_size: 8
+  learning_rate: 0.001

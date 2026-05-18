@@ -1,0 +1,27 @@
+train:
+  batch_size: 8
+  num_epochs: 50
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler: cosine
+  warmup_epochs: 5
+  num_workers: 4
+  seed: 42
+
+data:
+  root: data/SROIE
+  input_size: [640, 640]
+  train_augment: true
+
+model:
+  fpn_channels: 128
+
+loss:
+  score_weight: 1.0
+  geo_weight: 1.0
+  angle_weight: 10.0
+
+eval:
+  iou_threshold: 0.5
+  score_threshold: 0.9
+  nms_threshold: 0.2
