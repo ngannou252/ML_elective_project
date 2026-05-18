@@ -9,7 +9,7 @@ train:
   seed: 42
 
 data:
-  root: data/SROIE
+  root: data/SROIE2019/SROIE2019
   input_size: [640, 640]
   train_augment: true
 
